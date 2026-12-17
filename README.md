@@ -2,6 +2,8 @@
 
 Four skills that teach your AI agent to get web data with Geonode.
 
+[Try Geonode for free](https://app.geonode.com/signup) · [MCP setup guide](https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview)
+
 | Skill | What it does | Try asking |
 | --- | --- | --- |
 | [scrape-page](skills/scrape-page/SKILL.md) | Saves a web page as clean Markdown. | “Save this article as Markdown with its source URL.” |
@@ -21,7 +23,6 @@ The skills are plain Markdown files. They work in any agent that reads `SKILL.md
 
 The skills call the tools of the hosted Geonode MCP server at `https://mcp.geonode.com/mcp`. Add it to your agent by following the [Geonode MCP setup guide](https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview), then sign in with your Geonode account or use a Geonode API key. Without either, only limited single-page extraction works.
 
-[Try Geonode for free](https://app.geonode.com/signup).
 
 ## What is sent and where
 
