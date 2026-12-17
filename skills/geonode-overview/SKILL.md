@@ -1,6 +1,6 @@
 ---
 name: geonode-overview
-description: Explain what Geonode is and what the user can do with it. Use when the user asks what the Geonode plugin or connector can do, how it works, how to get started, or about access, the free plan or limits.
+description: Explain what Geonode is and what the user can do with it. Use when the user asks what Geonode can do, how it works, how to get started, or about access, the free plan or limits.
 ---
 
 # What Geonode does
@@ -18,8 +18,12 @@ What to use for what:
 - Long work runs in the background; follow it with `job`, `batch_status`, `crawl_status`, `search_job` or `map_job`. `statistics` shows usage.
 
 How access works:
-- A user who connected by signing in to their Geonode account can use every tool. A new account gets the free plan when the user clicks Allow on the consent screen.
-- Each connection has a monthly request cap set on that screen. When it is used up, calls fail with PAYMENT_REQUIRED (HTTP 402) until the user raises the cap in the Geonode dashboard (Settings > Connected apps) or the month resets on the 1st (UTC).
-- Without signing in, only `extract` runs, with tight limits.
+- Connect the Geonode MCP server (https://mcp.geonode.com/mcp) with a Geonode API key, or sign in with a Geonode account where the client supports it. Either gives every tool under the account's plan.
+
+- Sign-in connections have a monthly request cap set on the consent screen. When it is used up, calls fail with PAYMENT_REQUIRED (HTTP 402) until the user raises the cap in the Geonode dashboard (Settings > Connected apps) or the month resets on the 1st (UTC).
+
+- Without either, only `extract` runs, with tight limits.
+
+- Get a key: Try Geonode for free at https://app.geonode.com/signup
 
 End with one concrete first step, such as extracting a page the user cares about.
