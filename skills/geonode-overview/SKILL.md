@@ -1,6 +1,6 @@
 ---
 name: geonode-overview
-description: Explain what Geonode is and what the user can do with it. Use when the user asks what the Geonode plugin or connector can do, how it works, how to get started, or about access, the free plan or limits.
+description: Explain what Geonode is and what the user can do with it. Use when the user asks what Geonode can do, how it works, how to get started, or about access, the free plan or limits.
 ---
 
 # What Geonode does
