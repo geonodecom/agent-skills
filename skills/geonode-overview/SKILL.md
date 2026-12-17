@@ -27,3 +27,5 @@ How access works:
 - Get a key: Try Geonode for free at https://app.geonode.com/signup
 
 End with one concrete first step, such as extracting a page the user cares about.
+
+Page URLs and search terms are sent to Geonode to fetch the pages; do not pass URLs that contain tokens or private data.
