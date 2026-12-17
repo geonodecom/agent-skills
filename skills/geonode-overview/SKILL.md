@@ -18,8 +18,10 @@ What to use for what:
 - Long work runs in the background; follow it with `job`, `batch_status`, `crawl_status`, `search_job` or `map_job`. `statistics` shows usage.
 
 How access works:
-- A user who connected by signing in to their Geonode account can use every tool. A new account gets the free plan when the user clicks Allow on the consent screen.
-- Each connection has a monthly request cap set on that screen. When it is used up, calls fail with PAYMENT_REQUIRED (HTTP 402) until the user raises the cap in the Geonode dashboard (Settings > Connected apps) or the month resets on the 1st (UTC).
-- Without signing in, only `extract` runs, with tight limits.
+- Connect the Geonode MCP server (https://mcp.geonode.com/mcp) by signing in with a Geonode account, where the client supports it, or with a Geonode API key. Try Geonode for free: https://app.geonode.com/signup
+
+- With an account or a key, every tool works. Sign-in connections have a monthly request cap set on the consent screen; when it is used up, calls fail with PAYMENT_REQUIRED (HTTP 402) until the user raises the cap in the Geonode dashboard (Settings > Connected apps) or the month resets on the 1st (UTC).
+
+- Without an account or a key, only `extract` runs, with tight limits.
 
 End with one concrete first step, such as extracting a page the user cares about.
